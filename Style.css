@@ -1,0 +1,70 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: 'Segoe UI', sans-serif;
+text-align:center;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+h1{
+margin:15px;
+letter-spacing:2px;
+}
+
+.clock{
+font-size:60px;
+margin:20px;
+padding:20px 40px;
+background:rgba(255,255,255,0.1);
+border-radius:12px;
+box-shadow:0 0 20px #00ffff;
+color:#00ffff;
+font-weight:bold;
+}
+
+.stopwatch{
+font-size:50px;
+margin:20px;
+padding:20px 40px;
+background:rgba(255,255,255,0.1);
+border-radius:12px;
+box-shadow:0 0 20px #ff9800;
+}
+
+button{
+padding:12px 25px;
+margin:10px;
+font-size:16px;
+cursor:pointer;
+border:none;
+border-radius:30px;
+color:white;
+transition:0.3s;
+}
+
+.start{
+background:linear-gradient(45deg,#00c853,#64dd17);
+}
+
+.stop{
+background:linear-gradient(45deg,#ff1744,#ff5252);
+}
+
+.reset{
+background:linear-gradient(45deg,#ff9100,#ffb300);
+}
+
+button:hover{
+transform:scale(1.1);
+box-shadow:0 0 15px white;
+}
